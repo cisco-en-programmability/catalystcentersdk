@@ -6,6 +6,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.2.3.0.5] - 2026-12-14
+### Changed
+- **API reference split into pages**: the single API page (about 19 MB) is now an index with one page per version and one per API group. Versions 3.1.3.0 and 3.2.3.0 are documented for the first time, and the quickstart links the 3.2.3.0 summary.
+
+### Fixed
+- **Read the Docs build**: builds failed with `ModuleNotFoundError: No module named 'vcs_versioning'`, so the published docs stopped updating. The build now uses Python 3.12 and installs the package with pip.
+- **Broken docs links**: the summary table links to the Cisco IMC and User and Roles groups, and the quickstart link to the Catalyst Center Data Object section, work again.
+
+### Removed
+- The PDF, ePub and zipped HTML downloads of the docs, and the `[source]` links next to each method. Both made the build too slow for Read the Docs.
+
 ## [3.2.3.0.4] - 2026-10-13
 ### Fixed
 - **3.2.3.0 docstrings**: 23 request body parameters documented with an empty type, such as `unitsOfMeasure()` in `creates_a_floor` and `managementAddress()` in `adds_a_new_network_device`, now say `string` or `integer`. No runtime change.
@@ -234,4 +245,5 @@ to "application".
 [3.2.3.0.2]: https://github.com/cisco-en-programmability/catalystcentersdk/compare/v3.2.3.0.1...v3.2.3.0.2
 [3.2.3.0.3]: https://github.com/cisco-en-programmability/catalystcentersdk/compare/v3.2.3.0.2...v3.2.3.0.3
 [3.2.3.0.4]: https://github.com/cisco-en-programmability/catalystcentersdk/compare/v3.2.3.0.3...v3.2.3.0.4
-[Unreleased]: https://github.com/cisco-en-programmability/catalystcentersdk/compare/v3.2.3.0.4...develop
+[3.2.3.0.5]: https://github.com/cisco-en-programmability/catalystcentersdk/compare/v3.2.3.0.4...v3.2.3.0.5
+[Unreleased]: https://github.com/cisco-en-programmability/catalystcentersdk/compare/v3.2.3.0.5...develop

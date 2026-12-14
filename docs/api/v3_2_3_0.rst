@@ -1,0 +1,84 @@
+.. currentmodule:: catalystcentersdk.api.v3_2_3_0
+
+==========================
+CatalystCenterAPI v3.2.3.0
+==========================
+
+API groups available in the :class:`~catalystcentersdk.CatalystCenterAPI` object for version ``3.2.3.0``. Each group has its own page.
+
+API groups
+----------
+
+.. autosummary::
+    :toctree: generated
+    :template: autosummary/api_group.rst
+    :nosignatures:
+
+    application_policy.ApplicationPolicy
+    applications.Applications
+    authentication_management.AuthenticationManagement
+    backup.Backup
+    cisco_imc.CiscoIMC
+    cisco_trusted_certificates.CiscoTrustedCertificates
+    clients.Clients
+    command_runner.CommandRunner
+    compliance.Compliance
+    configuration_archive.ConfigurationArchive
+    configuration_templates.ConfigurationTemplates
+    device_onboarding_pnp.DeviceOnboardingPnp
+    device_replacement.DeviceReplacement
+    devices.Devices
+    discovery.Discovery
+    eox.EoX
+    event_management.EventManagement
+    fabric_wireless.FabricWireless
+    file.File
+    health_and_performance.HealthAndPerformance
+    industrial_configuration.IndustrialConfiguration
+    issues.Issues
+    itsm.Itsm
+    itsm_integration.ItsmIntegration
+    know_your_network.KnowYourNetwork
+    lan_automation.LanAutomation
+    licenses.Licenses
+    network_settings.NetworkSettings
+    path_trace.PathTrace
+    platform.Platform
+    reports.Reports
+    restore.Restore
+    sda.Sda
+    security.Security
+    security_advisories.SecurityAdvisories
+    sensors.Sensors
+    site_design.SiteDesign
+    sites.Sites
+    software_image_management_swim.SoftwareImageManagementSwim
+    system_settings.SystemSettings
+    system_software_upgrade.SystemSoftwareUpgrade
+    tag.Tag
+    task.Task
+    topology.Topology
+    user_and_roles.UserAndRoles
+    users.Users
+    wired.Wired
+    wireless.Wireless
+
+
+.. _v3_2_3_0 summary:
+
+v3.2.3.0 summary
+----------------
+
+.. include:: api_structure_table_v3_2_3_0.rst
+
+
+.. _v3_2_3_0 aliases:
+
+v3.2.3.0 backward-compatible aliases
+------------------------------------
+
+Endpoints whose canonical (clean-named) method now targets the v2 API path
+also expose a ``_v2``-suffixed alias for code written against the older
+explicit naming. The alias simply forwards to the canonical method.
+
+.. include:: api_aliases_table_v3_2_3_0.rst

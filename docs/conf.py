@@ -17,11 +17,11 @@ language = "en"
 
 extensions = [
     "sphinx.ext.autodoc",
+    "sphinx.ext.autosummary",
     "sphinx.ext.doctest",
     "sphinx.ext.intersphinx",
     "sphinx.ext.todo",
     "sphinx.ext.coverage",
-    "sphinx.ext.viewcode",
     "sphinx.ext.napoleon",
     "sphinx_search.extension",
 ]
@@ -29,12 +29,20 @@ extensions = [
 
 master_doc = "index"
 source_suffix = ".rst"
-exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
+exclude_patterns = [
+    "_build",
+    "Thumbs.db",
+    ".DS_Store",
+    "api/api_structure_table_*.rst",
+    "api/api_aliases_table_*.rst",
+]
 templates_path = ["_templates"]
 pygments_style = "sphinx"
 
 
 add_module_names = False
+# Speeds up builds with thousands of methods.
+toc_object_entries = False
 autodoc_member_order = "bysource"
 # autodoc_default_flags = ['members', 'undoc-members']
 autodoc_default_options = {
