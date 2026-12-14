@@ -6,7 +6,7 @@ Introduction
 
 
 Work with the CatalystCenter APIs in Native Python!
------------------------------------------------
+---------------------------------------------------
 
 Sure, working with the CatalystCenter APIs is easy (see
 `api_docs`_).  They are RESTful,  naturally structured,
@@ -156,7 +156,7 @@ distributed as a source distribution (no binaries) via :ref:`PyPI <Install>`,
 and the complete :ref:`source code <Source Code>` is available on GitHub.
 
 catalystcentersdk License
---------------------
+-------------------------
 
 .. include:: ../../LICENSE
 

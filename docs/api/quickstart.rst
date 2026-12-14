@@ -14,7 +14,7 @@ Make sure that you have:
 * catalystcentersdk :ref:`upgraded to the latest version <Upgrade>`
 
 Get your CatalystCenter Access Token
---------------------------------
+------------------------------------
 
 To interact with the CatalystCenter APIs, you must have a **CatalystCenter Access Token**.
 A CatalystCenter Access Token is how the CatalystCenter APIs validate access and identify the
@@ -87,7 +87,7 @@ shell starts up or before your run a script:
 
 
 Create a CatalystCenterAPI "Connection Object"
------------------------------------------
+----------------------------------------------
 
 To make interacting with the CatalystCenter APIs as simple and intuitive as
 possible, all of the APIs have 'wrapped' underneath a single interface.  To get
@@ -283,6 +283,8 @@ A summary of the structure is available for each version supported
 + :ref:`v3.1.3.0 <v3_1_3_0 summary>`
 
 + :ref:`v3.1.6.0 <v3_1_6_0 summary>`
+
++ :ref:`v3.2.3.0 <v3_2_3_0 summary>`
 
 You can easily access and call any of these methods directly from your
 :class:`CatalystCenterAPI` connection object:
@@ -482,8 +484,8 @@ help clean up your code and make coding easier:
             "Beautiful is better than ugly."
             "Simple is better than complex."
 
-The currently modeled :ref:`CatalystCenter Data Object` with its
-functions, is available :ref:`here <CatalystCenter Data Object>` in the
+The currently modeled :ref:`Catalyst Center Data Object` with its
+functions, is available :ref:`here <Catalyst Center Data Object>` in the
 :ref:`User API Doc`.
 
 
@@ -495,7 +497,7 @@ of new attributes and data as they are returned.
 
 
 Configuring Logging for catalystcentersdk
-------------------------------------
+-----------------------------------------
 
 The main catalystcentersdk logger is catalystcentersdk.
 
